@@ -12,28 +12,27 @@ Este repositorio es **solo para descargas**. El código fuente es privado.
 
 | Plataforma | Archivo | Enlace |
 |---|---|---|
-| **Windows** | Instalador (Inno Setup) | [CloudTerm-1.2.1-windows-x64-instalador.exe](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.2.1/CloudTerm-1.2.1-windows-x64-instalador.exe) |
-| **Windows** | Instalador NSIS x64 | [CloudTerm_1.2.1_x64-setup.exe](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.2.1/CloudTerm_1.2.1_x64-setup.exe) |
-| **Linux** | .deb (amd64 / arm64) | [amd64](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.2.1/CloudTerm_1.2.1_amd64.deb) · [arm64](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.2.1/CloudTerm_1.2.1_arm64.deb) |
-| **Linux** | AppImage (x86_64 / aarch64) | [x86_64](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.2.1/CloudTerm_1.2.1_amd64.AppImage) · [aarch64](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.2.1/CloudTerm_1.2.1_aarch64.AppImage) |
-| **Android** | APK firmado (Android 8+) | [CloudTerm-android-1.6.2.apk](https://github.com/pilahito/CloudTerm-Releases/releases/download/android-v1.6.2/CloudTerm-android-1.6.2.apk) |
+| **Windows** | Instalador x64 | [CloudTerm_1.3.0_x64-setup.exe](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.3.0/CloudTerm_1.3.0_x64-setup.exe) |
+| **Linux** | AppImage (x86_64) | [CloudTerm_1.3.0_amd64.AppImage](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.3.0/CloudTerm_1.3.0_amd64.AppImage) |
+| **Linux** | .deb (amd64) | [CloudTerm_1.3.0_amd64.deb](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.3.0/CloudTerm_1.3.0_amd64.deb) |
+| **Android** | APK firmado (Android 8+) | [CloudTerm-android-1.8.0.apk](https://github.com/pilahito/CloudTerm-Releases/releases/download/android-v1.8.0/CloudTerm-android-1.8.0.apk) |
 
 Las etiquetas son `desktop-vX.Y.Z` para escritorio y `android-vX.Y.Z` para Android. Las apps buscan actualizaciones aquí.
 
 ## Novedades
 
-**Android 1.6.2**
+**Escritorio 1.3.0**
 
-- Teclas de la terminal siempre a la vista, con repetición y Ctrl/Alt fijables.
-- Vista horizontal más compacta.
-- Corregidos el terminal en blanco, el botón «Desconectar» tapado y los nombres de archivo ilegibles.
+- Hindi, urdu (Pakistán, de derecha a izquierda) y ruso.
+- IA: entra con tu cuenta de Google y usa Gemini sin clave de API.
+- Pixel Agents con personajes nuevos, distintos para cada servidor.
+- Botón «VS Code» y guardado en el servidor corregido.
 
-**Escritorio 1.2.2** (en preparación)
+**Android 1.8.0**
 
-- Guardar un archivo en el servidor ya no deja restos del texto anterior.
-- Botón «VS Code»: abre el archivo del servidor en tu editor y lo sube al guardar.
-- El editor se abre en el servidor conectado y recuerda la última carpeta.
-- Nuevos atajos: Ctrl+Mayús+C, Ctrl+Mayús+P y Ctrl+1…5.
+- El diseño del escritorio, conexión rápida y servidores recientes.
+- Español, inglés, hindi, urdu y ruso.
+- Personajes nuevos en Agentes.
 
 ## Capturas
 
@@ -43,7 +42,7 @@ Las etiquetas son `desktop-vX.Y.Z` para escritorio y `android-vX.Y.Z` para Andro
 
 ## Apoyar CloudTerm
 
-Si CloudTerm te es útil, puedes apoyarlo en **[Ko-fi](https://ko-fi.com/davidmorenorufino)**. Quien apoya recibe un código de Supporter que desbloquea temas extra.
+Si CloudTerm te es útil, puedes apoyarlo en **[Ko-fi](https://ko-fi.com/davidmorenorufino)**. Los códigos de Supporter y los temas extra estarán disponibles más adelante.
 
 ## Licencia
 
