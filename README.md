@@ -17,6 +17,10 @@ Este repositorio es **solo para descargas**. El código fuente es privado.
 | **Linux** | .deb (amd64) | [CloudTerm_1.3.0_amd64.deb](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.3.0/CloudTerm_1.3.0_amd64.deb) |
 | **Android** | APK firmado (Android 8+) | [CloudTerm-android-1.8.0.apk](https://github.com/pilahito/CloudTerm-Releases/releases/download/android-v1.8.0/CloudTerm-android-1.8.0.apk) |
 
+En Windows el instalador no lleva firma digital, así que puede salir el aviso azul de SmartScreen. Si lo has bajado de esta página, pulsa **Más información → Ejecutar de todas formas**. GitHub muestra la huella SHA-256 junto a cada archivo, por si quieres comprobarlo.
+
+La 1.3.0 de Linux es solo para procesadores x86_64, no para ARM.
+
 Las etiquetas son `desktop-vX.Y.Z` para escritorio y `android-vX.Y.Z` para Android. Las apps buscan actualizaciones aquí.
 
 ## Novedades
@@ -25,7 +29,7 @@ Las etiquetas son `desktop-vX.Y.Z` para escritorio y `android-vX.Y.Z` para Andro
 
 - Hindi, urdu (Pakistán, de derecha a izquierda) y ruso.
 - IA: entra con tu cuenta de Google y usa Gemini sin clave de API.
-- Pixel Agents con personajes nuevos, distintos para cada servidor.
+- Pixel Agents con personajes nuevos, distintos para cada servidor (sección bloqueada por ahora, ver [Apoyar](#apoyar-cloudterm)).
 - Botón «VS Code» y guardado en el servidor corregido.
 
 **Android 1.8.0**
@@ -42,7 +46,7 @@ Las etiquetas son `desktop-vX.Y.Z` para escritorio y `android-vX.Y.Z` para Andro
 
 ## Apoyar CloudTerm
 
-Si CloudTerm te es útil, puedes apoyarlo en **[Ko-fi](https://ko-fi.com/davidmorenorufino)**. Los códigos de Supporter y los temas extra estarán disponibles más adelante.
+Si CloudTerm te es útil, puedes apoyarlo en **[Ko-fi](https://ko-fi.com/davidmorenorufino)**. Los códigos de Supporter, que abren los temas extra y Pixel Agents en el escritorio, todavía **no están disponibles**: donar ahora no los desbloquea.
 
 ## Licencia
 
