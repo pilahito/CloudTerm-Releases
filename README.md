@@ -12,10 +12,10 @@ Aquí tienes las **descargas oficiales**.
 
 | Plataforma | Archivo | Enlace |
 |---|---|---|
-| **Windows** | Instalador x64 | [CloudTerm_1.3.0_x64-setup.exe](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.3.0/CloudTerm_1.3.0_x64-setup.exe) |
-| **Linux** | AppImage (x86_64) | [CloudTerm_1.3.0_amd64.AppImage](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.3.0/CloudTerm_1.3.0_amd64.AppImage) |
-| **Linux** | .deb (amd64) | [CloudTerm_1.3.0_amd64.deb](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.3.0/CloudTerm_1.3.0_amd64.deb) |
-| **Android** | APK firmado (Android 8+) | [CloudTerm-android-1.8.0.apk](https://github.com/pilahito/CloudTerm-Releases/releases/download/android-v1.8.0/CloudTerm-android-1.8.0.apk) |
+| **Windows** | Instalador x64 | [CloudTerm_1.4.0_x64-setup.exe](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.4.0/CloudTerm_1.4.0_x64-setup.exe) |
+| **Linux** | AppImage (x86_64) | [CloudTerm_1.4.0_amd64.AppImage](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.4.0/CloudTerm_1.4.0_amd64.AppImage) |
+| **Linux** | .deb (amd64) | [CloudTerm_1.4.0_amd64.deb](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.4.0/CloudTerm_1.4.0_amd64.deb) |
+| **Android** | APK firmado (Android 8+) | [CloudTerm-android-1.9.0.apk](https://github.com/pilahito/CloudTerm-Releases/releases/download/android-v1.9.0/CloudTerm-android-1.9.0.apk) |
 
 En Windows puede salir el aviso azul de SmartScreen, porque el instalador no lleva firma digital. Si lo has bajado de esta página, pulsa **Más información → Ejecutar de todas formas**.
 
@@ -23,18 +23,21 @@ En Linux hace falta un procesador x86_64.
 
 ## Novedades
 
-**Escritorio 1.3.0**
+**Escritorio 1.4.0**
 
-- Hindi, urdu (Pakistán, de derecha a izquierda) y ruso.
-- IA: entra con tu cuenta de Google y usa Gemini sin clave de API.
-- Pixel Agents con personajes nuevos, distintos para cada servidor (próximamente).
-- Botón «VS Code» y guardado en el servidor corregido.
+- Avisa cuando hay versión nueva y la instala desde la propia app.
+- Vuelve a conectar con Intro si se corta la sesión.
+- Buscador en la terminal y pestañas más cómodas.
+- Ventana de novedades y registro de avisos.
 
-**Android 1.8.0**
+Si tienes la 1.3.0 o anterior, instala esta a mano una vez: esas versiones no avisan solas.
 
-- El diseño del escritorio, conexión rápida y servidores recientes.
-- Español, inglés, hindi, urdu y ruso.
-- Personajes nuevos en Agentes.
+**Android 1.9.0**
+
+- Botón «Volver a conectar» que conserva la pantalla.
+- Novedades al actualizar y APK comprobado antes de instalarse.
+
+**Idiomas**: español, inglés, hindi, urdu y ruso en las dos; chino también en el escritorio.
 
 ## Capturas
 
