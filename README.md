@@ -16,11 +16,11 @@ Este repositorio es **solo para descargas**. El código fuente es privado.
 | **Windows** | Instalador NSIS x64 | [CloudTerm_1.2.1_x64-setup.exe](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.2.1/CloudTerm_1.2.1_x64-setup.exe) |
 | **Linux** | .deb (amd64 / arm64) | [amd64](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.2.1/CloudTerm_1.2.1_amd64.deb) · [arm64](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.2.1/CloudTerm_1.2.1_arm64.deb) |
 | **Linux** | AppImage (x86_64 / aarch64) | [x86_64](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.2.1/CloudTerm_1.2.1_amd64.AppImage) · [aarch64](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.2.1/CloudTerm_1.2.1_aarch64.AppImage) |
-| **Android** | APK firmado (Android 8+) | [Última versión](https://github.com/pilahito/CloudTerm-Releases/releases?q=android) |
+| **Android** | APK firmado (Android 8+) | [CloudTerm-android-1.6.2.apk](https://github.com/pilahito/CloudTerm-Releases/releases/download/android-v1.6.2/CloudTerm-android-1.6.2.apk) |
 
 Las etiquetas son `desktop-vX.Y.Z` para escritorio y `android-vX.Y.Z` para Android. Las apps buscan actualizaciones aquí.
 
-## Novedades de las próximas versiones
+## Novedades
 
 **Android 1.6.2**
 
@@ -28,7 +28,7 @@ Las etiquetas son `desktop-vX.Y.Z` para escritorio y `android-vX.Y.Z` para Andro
 - Vista horizontal más compacta.
 - Corregidos el terminal en blanco, el botón «Desconectar» tapado y los nombres de archivo ilegibles.
 
-**Escritorio 1.2.2**
+**Escritorio 1.2.2** (en preparación)
 
 - Guardar un archivo en el servidor ya no deja restos del texto anterior.
 - Botón «VS Code»: abre el archivo del servidor en tu editor y lo sube al guardar.
