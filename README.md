@@ -1,6 +1,6 @@
 # CloudTerm — Descargas
 
-**CloudTerm** es un cliente SSH/SFTP moderno para **Windows, Linux y Android**: terminal con pestañas, gestor de archivos SFTP, túneles, gestor de claves, snippets, temas, asistente IA y sincronización cifrada de extremo a extremo (Google Drive, Gist u OneDrive) entre escritorio y móvil.
+**CloudTerm** es un cliente SSH/SFTP moderno para **Windows, Linux y Android**: terminal con pestañas, gestor de archivos SFTP, túneles, gestor de claves, snippets, temas, asistente IA y copias cifradas. En escritorio se pueden usar Google Drive, Gist u OneDrive; en Android la copia cifrada se exporta e importa manualmente. La sincronización entre escritorio y móvil todavía no está disponible.
 
 Aquí tienes las **descargas oficiales**.
 
