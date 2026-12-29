@@ -1,6 +1,6 @@
 # CloudTerm — Descargas
 
-**CloudTerm** es un cliente SSH/SFTP moderno para **Windows, Linux y Android**: terminal con pestañas, gestor de archivos SFTP, túneles, gestor de claves, snippets, temas, asistente IA y copias cifradas. En escritorio se pueden usar Google Drive, Gist u OneDrive; en Android la copia cifrada se exporta e importa manualmente. La sincronización entre escritorio y móvil todavía no está disponible.
+**CloudTerm** es un cliente SSH/SFTP moderno para **Windows, Linux y Android**: terminal con pestañas, gestor de archivos SFTP, túneles, gestor de claves, snippets, temas, asistente IA y sincronización cifrada de extremo a extremo (Google Drive, Gist u OneDrive) entre escritorio y móvil.
 
 Aquí tienes las **descargas oficiales**.
 
@@ -12,10 +12,10 @@ Aquí tienes las **descargas oficiales**.
 
 | Plataforma | Archivo | Enlace |
 |---|---|---|
-| **Windows** | Instalador x64 | [CloudTerm_1.4.0_x64-setup.exe](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.4.0/CloudTerm_1.4.0_x64-setup.exe) |
-| **Linux** | AppImage (x86_64) | [CloudTerm_1.4.0_amd64.AppImage](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.4.0/CloudTerm_1.4.0_amd64.AppImage) |
-| **Linux** | .deb (amd64) | [CloudTerm_1.4.0_amd64.deb](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.4.0/CloudTerm_1.4.0_amd64.deb) |
-| **Android** | APK firmado (Android 8+) | [CloudTerm-android-1.9.0.apk](https://github.com/pilahito/CloudTerm-Releases/releases/download/android-v1.9.0/CloudTerm-android-1.9.0.apk) |
+| **Windows** | Instalador x64 | [CloudTerm_1.4.1_x64-setup.exe](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.4.1/CloudTerm_1.4.1_x64-setup.exe) |
+| **Linux** | AppImage (x86_64) | [CloudTerm_1.4.1_amd64.AppImage](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.4.1/CloudTerm_1.4.1_amd64.AppImage) |
+| **Linux** | .deb (amd64) | [CloudTerm_1.4.1_amd64.deb](https://github.com/pilahito/CloudTerm-Releases/releases/download/desktop-v1.4.1/CloudTerm_1.4.1_amd64.deb) |
+| **Android** | APK firmado (Android 8+) | [CloudTerm-android-1.12.0.apk](https://github.com/pilahito/CloudTerm-Releases/releases/download/android-v1.12.0/CloudTerm-android-1.12.0.apk) |
 
 En Windows puede salir el aviso azul de SmartScreen, porque el instalador no lleva firma digital. Si lo has bajado de esta página, pulsa **Más información → Ejecutar de todas formas**.
 
@@ -23,7 +23,7 @@ En Linux hace falta un procesador x86_64.
 
 ## Novedades
 
-**Escritorio 1.4.0**
+**Escritorio 1.4.1**
 
 - Avisa cuando hay versión nueva y la instala desde la propia app.
 - Vuelve a conectar con Intro si se corta la sesión.
@@ -32,12 +32,15 @@ En Linux hace falta un procesador x86_64.
 
 Si tienes la 1.3.0 o anterior, instala esta a mano una vez: esas versiones no avisan solas.
 
-**Android 1.9.0**
+**Android 1.12.0**
 
-- Botón «Volver a conectar» que conserva la pantalla.
-- Novedades al actualizar y APK comprobado antes de instalarse.
+- IA en el propio móvil: recomienda una ligera, equilibrada o potente según el teléfono.
+- Menú ☰ con archivos, túneles, snippets, claves, historial y hosts conocidos.
+- El teclado funciona con Gboard y otros: antes se perdían las letras.
+- Zoom con dos dedos, teclas que se pueden ocultar y más sitio para la terminal.
+- Pestañas como las del PC.
 
-**Idiomas**: español, inglés, hindi, urdu y ruso en las dos; chino también en el escritorio.
+**Idiomas**: español, inglés, chino, hindi, urdu y ruso en las dos.
 
 ## Capturas
 
