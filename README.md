@@ -25,22 +25,23 @@ En Linux hace falta un procesador x86_64.
 
 **Escritorio 1.4.1**
 
-- Avisa cuando hay versión nueva y la instala desde la propia app.
-- Vuelve a conectar con Intro si se corta la sesión.
-- Buscador en la terminal y pestañas más cómodas.
-- Ventana de novedades y registro de avisos.
+- Si tienes la 1.4.0, CloudTerm te ofrece esta versión sola.
+- Linux: las contraseñas y claves guardadas ya no se pierden al reiniciar. Ahora van al llavero del sistema (GNOME Keyring o KWallet). Si se habían borrado, escríbelas una última vez.
+- Los equipos con temas ya desbloqueados los conservan al actualizar.
 
 Si tienes la 1.3.0 o anterior, instala esta a mano una vez: esas versiones no avisan solas.
 
-**Android 1.12.0**
+**Android 1.12.0** (se instala encima de la versión anterior sin perder servidores ni claves)
 
-- IA en el propio móvil: recomienda una ligera, equilibrada o potente según el teléfono.
-- Menú ☰ con archivos, túneles, snippets, claves, historial y hosts conocidos.
-- El teclado funciona con Gboard y otros: antes se perdían las letras.
-- Zoom con dos dedos, teclas que se pueden ocultar y más sitio para la terminal.
-- Pestañas como las del PC.
+- **Revisar antes de enviar**: avisa de los comandos peligrosos y de los pegados con varias líneas. Puedes corregirlos antes de enviarlos, o apagar el aviso.
+- **Dictado y S Pen**: dicta o escribe a mano; siempre revisas el texto tú.
+- **Modo de una mano** (opcional): Pegar, Intro y Ctrl+C grandes abajo.
+- **La IA conoce tu servidor**: lee en solo lectura el sistema, los programas y los servicios. Con IA en la nube va apagada hasta que la actives.
+- **IA en el propio móvil**, sin internet, según la memoria del teléfono. Te ayuda a elegir cuál usar.
+- **Más privacidad** (opcional): ocultar la pantalla en recientes y pedir la huella al volver.
+- Teclado, zoom con dos dedos y menú ☰ con todas las herramientas.
 
-**Idiomas**: español, inglés, chino, hindi, urdu y ruso en las dos.
+**Idiomas** (Android): español, inglés, hindi, urdu, ruso y chino.
 
 ## Capturas
 
@@ -50,7 +51,9 @@ Si tienes la 1.3.0 o anterior, instala esta a mano una vez: esas versiones no av
 
 ## Apoyar CloudTerm
 
-Si CloudTerm te es útil, puedes apoyarlo en **[Ko-fi](https://ko-fi.com/davidmorenorufino)**. Por ahora es una donación voluntaria: los códigos de Supporter, con temas extra y Pixel Agents para el escritorio, llegarán más adelante.
+Si CloudTerm te es útil, puedes apoyarlo en **[Ko-fi](https://ko-fi.com/davidmorenorufino)**.
+
+Los temas de Supporter de la app Android se desbloquean con un código CT1 que el autor envía tras una donación. Introdúcelo en *Ajustes → Apoyar CloudTerm → Canjear*. Los temas gratis no necesitan código.
 
 ## Licencia
 
